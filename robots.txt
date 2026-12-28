@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Host: tanyabaikal.ru
+Sitemap: https://tanyabaikal.ru/sitemap.xml
